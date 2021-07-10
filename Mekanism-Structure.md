@@ -9,6 +9,6 @@
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/mek_interface.png)   
 * The energy amount in the structure is represented by the the size of the "core" in the structure:   
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/mek_cube_core.gif)   
-* Note that the this also support not-cube-shape, but it may looks strange:
-  ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/high_mek_cube.png)
+* Note that the this also support not-cube-shape, but it may looks strange:   
+  ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/high_mek_cube.png)   
 * Other usage of this structure is the same as the normal battery structures.

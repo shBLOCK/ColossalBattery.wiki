@@ -1,4 +1,4 @@
-**Some render code and textures are copied from Mekanism!!! The auther of mekanism hasn't reply about this yet, so I haven't got the permission to use them!!!**   
+**Some render code are copied from Mekanism!!!**   
 **You have to install mekanism mod for this to work, other wise it won't render the structure!!!**   
  
 # Mekanism Structure   

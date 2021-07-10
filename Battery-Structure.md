@@ -17,6 +17,7 @@
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/basic_battery.png)
 * Note that the structure can be not-cube-shape, so you can also make batteries like these:
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/long_battery.png)
+  ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/high_battery.png)
   
 * After the structure is formed, you can break any block in the structure to deconstruct it.   
 

@@ -13,7 +13,7 @@
   * Battery Interface
 * The structure won't form if it touches another structure:   
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/touch_other.png)
-* When you're done, right click the battery core with empty hand, this will start the structure validation. If will go though all the structure types and form the structure with the matched one, and send a success message to the chat. But if the structure didn't match anyone, it will output error messages for every structure type (might improve the error message system in the future).   
+* When you're done, right click the battery core with empty hand, this will start the structure validation. It will go though all the structure types and form the structure with the matched one, and send a success message to the chat. But if the structure didn't match anyone, it will output error messages for every structure type (might improve the error message system in the future).   
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/basic_battery.png)   
 * Note that the structure can be not-cube-shape, so you can also make batteries like these:   
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/long_battery.png)   

@@ -27,4 +27,4 @@
   ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/energy_bar.png)
 * Access the power:
   * Battery Core: you can access the power in the structure by the core, for example, you can connect a energy cable to the core if it support FE. But the core block won't actively input or output power, which means you have to "pump" the power in or out of the core.
-  * Battery Interface: It have all the functionality that the core has, but it can also actively input or output the power. You can shift-click the block to cycle between there modes (gray:normal, blue:auto input, orange:auto output)
+  * Battery Interface: It have all the functionality that the core has, but it can also actively input or output the power (the I/O rate is equal to the energy transfer rate). You can shift-click the block to cycle between there modes (gray:normal, blue:auto input, orange:auto output)

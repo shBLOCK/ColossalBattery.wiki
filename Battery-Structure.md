@@ -1,6 +1,6 @@
 # How to build   
 * The structure must be a cuboid (can be not a cube)
-* The side length must be between 3 and the configurable max size (but if it's too large, it will cause an error and the structure won't form)
+* The side length must be between 3 and the configurable max size (but because the way I detect the structure, if it's too large, it will cause an error and the structure won't form)
 * There's 3 types of special block that's required for every battery type, all the blocks in the structure must match them for the structure to be vaild:
   * Frame (if there's no special instructions, the frame block should be the same as wall blocks):  
       ![](https://github.com/shBLOCK/ColossalBattery/blob/master/images/frame.png)

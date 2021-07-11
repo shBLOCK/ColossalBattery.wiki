@@ -19,4 +19,4 @@
 |Mek Elite   |Mek~Wall   |Air (No block)             |Elite Mek Core Material   |~             |~             |FALSE               |
 |Mek Ultimate|Mek~Wall   |Air (No block)             |Ultimate Mek Core Material|~             |~             |FALSE               |  
 
-**Because java's long limit, the Ultimate type have a max capacity (9223372036854775807), it won't be larger no matter how big the structure is! And if you use another mod to get the power amount in the structure, the limit is MAX_INT (2147483647)**
+**Because java's long limit, the Ultimate type have a max capacity (9223372036854775807), it won't be larger no matter how big the structure is! And if you use another mod to get the power amount in the structure, the limit is MAX_INT (2147483647). But the transfer rate (for only the ultimate type) is per-face instead of per-structure**

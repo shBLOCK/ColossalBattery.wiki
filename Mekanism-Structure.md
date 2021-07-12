@@ -1,5 +1,6 @@
 **Some render code are copied from Mekanism!!!**   
 **You have to install mekanism mod for this to work, other wise it won't render the structure!!!**   
+**The render code is frequently changed, so it might looks different from the images down below. In version 1.0.8+, the core render amount is in the config file so you can change it (require mc restart to update the amount)**
  
 # Mekanism Structure   
 * It's basicly the same as battery structures, but it requires air block (no block) on the wall, but needs the frame block. The structure should be like this (the filler block is partly transparent):   
